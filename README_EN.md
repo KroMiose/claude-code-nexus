@@ -4,7 +4,7 @@
 
 > 🤖 **A Claude API Proxy Service Platform - Seamlessly Compatible with Any OpenAI API Service for Claude Code CLI**
 
-[![Deployment Status](https://img.shields.io/badge/Deployment-Online-brightgreen)](https://claude.nekro.ai/) [![License](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE) [![QQ Group 1](<https://img.shields.io/badge/QQ_Group1-636925153(Nearly_Full)-12B7F3?style=flat-square&logo=tencentqq>)](https://qm.qq.com/q/eT30LxDcSA) [![QQ Group 2](<https://img.shields.io/badge/QQ_Group2-679808796(New)-12B7F3?style=flat-square&logo=tencentqq>)](https://qm.qq.com/q/ZQ6QHdkXu0) [![Discord](https://img.shields.io/badge/Discord-Join_Channel-5865F2?style=flat-square&logo=discord)](https://discord.gg/eMsgwFnxUB)
+[![Deployment Status](https://img.shields.io/badge/Deployment-Online-brightgreen)](https://claude.nekro.ai/) [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE) [![QQ Group 1](<https://img.shields.io/badge/QQ_Group1-636925153(Nearly_Full)-12B7F3?style=flat-square&logo=tencentqq>)](https://qm.qq.com/q/eT30LxDcSA) [![QQ Group 2](<https://img.shields.io/badge/QQ_Group2-679808796(New)-12B7F3?style=flat-square&logo=tencentqq>)](https://qm.qq.com/q/ZQ6QHdkXu0) [![Discord](https://img.shields.io/badge/Discord-Join_Channel-5865F2?style=flat-square&logo=discord)](https://discord.gg/eMsgwFnxUB)
 
 **Claude Code Nexus** is a high-performance AI proxy service platform deployed on Cloudflare. It's specifically designed for [Claude Code CLI](https://github.com/claude-code/cli), providing a compatibility layer that allows you to seamlessly forward Claude Code requests to **any OpenAI-compatible API service**, such as OneAPI, Azure OpenAI, local Ollama, or any other LLM service that follows the OpenAI specification.
 
@@ -79,7 +79,7 @@ Welcome to participate in the project through the following ways:
 
 ## 📄 License
 
-This project is licensed under the [MIT License](./LICENSE).
+This project is licensed under the [MITNC-1.0 (MIT + NO CLAUDE) License](./LICENSE).
 
 ## ⭐ Star Trend
 

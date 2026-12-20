@@ -4,7 +4,7 @@
 
 > 🤖 **一个 Claude API 代理服务平台 - 让 Claude Code CLI 无缝兼容任何 OpenAI API 服务**
 
-[![部署状态](https://img.shields.io/badge/部署-在线-brightgreen)](https://claude.nekro.ai/) [![License](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE) [![QQ群1](<https://img.shields.io/badge/QQ群1-636925153(将满)-12B7F3?style=flat-square&logo=tencentqq>)](https://qm.qq.com/q/eT30LxDcSA) [![QQ群2](<https://img.shields.io/badge/QQ群2-679808796(新开)-12B7F3?style=flat-square&logo=tencentqq>)](https://qm.qq.com/q/ZQ6QHdkXu0) [![Discord](https://img.shields.io/badge/Discord-加入频道-5865F2?style=flat-square&logo=discord)](https://discord.gg/eMsgwFnxUB)
+[![部署状态](https://img.shields.io/badge/部署-在线-brightgreen)](https://claude.nekro.ai/) [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE) [![QQ群1](<https://img.shields.io/badge/QQ群1-636925153(将满)-12B7F3?style=flat-square&logo=tencentqq>)](https://qm.qq.com/q/eT30LxDcSA) [![QQ群2](<https://img.shields.io/badge/QQ群2-679808796(新开)-12B7F3?style=flat-square&logo=tencentqq>)](https://qm.qq.com/q/ZQ6QHdkXu0) [![Discord](https://img.shields.io/badge/Discord-加入频道-5865F2?style=flat-square&logo=discord)](https://discord.gg/eMsgwFnxUB)
 
 **Claude Code Nexus** 是一个部署在 Cloudflare 上的高性能 AI 代理服务平台。它专为 [Claude Code CLI](https://github.com/claude-code/cli) 设计，通过一个兼容层，让你可以将 Claude Code 的请求无缝转发到**任何 OpenAI 兼容的 API 服务**，例如 OneAPI、Azure OpenAI、本地的 Ollama，或是其他任何遵循 OpenAI 规范的 LLM 服务。
 
@@ -79,7 +79,7 @@ claude
 
 ## 📄 许可证
 
-本项目基于 [MIT License](./LICENSE) 开源。
+本项目采用 [MITNC-1.0 (MIT + NO CLAUDE)](./LICENSE) 许可协议。
 
 ## ⭐ Star 趋势
 
